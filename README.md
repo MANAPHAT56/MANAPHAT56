@@ -1,4 +1,4 @@
-# MANAPHAT
+<p align="center"><img src="banner.svg" alt="MANAPHAT, Full-stack developer" width="100%"></p>
 
 Full-stack developer building web applications from the interface to deployment.
 
@@ -8,18 +8,15 @@ Full-stack developer building web applications from the interface to deployment.
 |---|---|---|
 | [Smart Vending](https://github.com/MANAPHAT56/SmartCakeVending) | QR ordering and PromptPay payment for cake vending machines, with an admin dashboard | Express, Prisma, Redis, MQTT, Stripe, Docker |
 | [PrintDrop](https://github.com/MANAPHAT56/PrintDrop) | Pre-order platform for product designs (MVP in development) | Next.js, NestJS, PostgreSQL, Prisma, TypeScript |
-| [Reverb Live Board](https://github.com/MANAPHAT56/php-reverb-tutorial) | Real-time WebSocket demo covering public and private channels and authorization | Laravel Reverb, Alpine.js, Echo |
-| [myOrder](https://github.com/MANAPHAT56/myorder) | Shop management system with admin review flows | Laravel, React, MySQL |
+| linkblade | | |
 | [Video Platform](https://github.com/MANAPHAT56/PVFProduction) | Video platform with HLS playback | React, Express, MongoDB, AWS S3 |
 
 ## Tools I work with
 
-**Languages** TypeScript, JavaScript, PHP
-
-**Frontend** React, Next.js, Tailwind CSS
-
-**Backend** NestJS, Express, Laravel
-
-**Data** PostgreSQL, MySQL, MongoDB, Redis
-
-**DevOps** Docker, GitHub Actions, Nginx, AWS S3
+| | |
+|---|---|
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=38bdf8) ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=38bdf8) ![PHP](https://img.shields.io/badge/PHP-0f172a?style=flat-square&logo=php&logoColor=38bdf8) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=38bdf8) ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=38bdf8) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=38bdf8) |
+| **Backend** | ![NestJS](https://img.shields.io/badge/NestJS-0f172a?style=flat-square&logo=nestjs&logoColor=38bdf8) ![Express](https://img.shields.io/badge/Express-0f172a?style=flat-square&logo=express&logoColor=38bdf8) ![Laravel](https://img.shields.io/badge/Laravel-0f172a?style=flat-square&logo=laravel&logoColor=38bdf8) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=38bdf8) ![MySQL](https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=38bdf8) ![MongoDB](https://img.shields.io/badge/MongoDB-0f172a?style=flat-square&logo=mongodb&logoColor=38bdf8) ![Redis](https://img.shields.io/badge/Redis-0f172a?style=flat-square&logo=redis&logoColor=38bdf8) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=38bdf8) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0f172a?style=flat-square&logo=githubactions&logoColor=38bdf8) ![Nginx](https://img.shields.io/badge/Nginx-0f172a?style=flat-square&logo=nginx&logoColor=38bdf8) |
