@@ -6,7 +6,7 @@ Full-stack developer building web applications from the interface to deployment.
 
 | Project | What it is | Built with |
 |---|---|---|
-| [Smart Vending](https://github.com/MANAPHAT56/SmartCakeVending) | QR ordering and PromptPay payment for cake vending machines, with an admin dashboard | Express, Prisma, Redis, MQTT, Stripe, Docker |
+| Smart Vending<br>• [Banklongcake-cDevice-UI](https://github.com/MANAPHAT56/Banklongcake-cDevice-UI) (ordering page)<br>• [Banklongcake-Admin-UI](https://github.com/MANAPHAT56/Banklongcake-Admin-UI) (admin dashboard)<br>• [Banklongcake-API](https://github.com/MANAPHAT56/Banklongcake-API) (backend) | QR ordering and PromptPay payment for cake vending machines, with an admin dashboard | Express, Prisma, Redis, MQTT, Stripe, Docker |
 | [PrintDrop](https://github.com/MANAPHAT56/PrintDrop) | Pre-order platform for product designs (MVP in development) | Next.js, NestJS, PostgreSQL, Prisma, TypeScript |
 | [Linkblade Studio](https://linkbladestudio.pages.dev/) | Web shop with a customizer for Italian charm bracelets, watches, keychains and Apple Watch bands | HTML, JavaScript, Cloudflare Pages |
 | [Video Platform](https://github.com/MANAPHAT56/PVFProduction) | Video platform with HLS playback | React, Express, MongoDB, AWS S3 |
